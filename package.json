@@ -1,0 +1,18 @@
+{
+  "name": "calling",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@twilio/voice-sdk": "^2.18.3",
+    "hono": "^4.12.19",
+    "livekit": "^0.0.1",
+    "twilio": "^6.0.2"
+  }
+}
